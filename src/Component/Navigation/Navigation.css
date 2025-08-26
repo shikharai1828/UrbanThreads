@@ -1,0 +1,4 @@
+.icon:hover{
+    transform: scale(1.02);
+    border: 1px solid #7f818b;
+}

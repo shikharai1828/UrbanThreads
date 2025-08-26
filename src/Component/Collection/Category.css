@@ -1,0 +1,11 @@
+.heading-text {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.line1, .line2 {
+  height: 1px;
+  width: 100%;
+  max-width: 410px;
+  background-color: rgba(245, 186, 191, 0.87);
+}

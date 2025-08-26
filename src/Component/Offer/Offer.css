@@ -1,0 +1,63 @@
+.offer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* allows stacking on smaller screens */
+  gap: 20px;
+  margin-top: 50px;
+  width: 100%;
+  padding: 0 20px; /* prevents overflow instead of margin-left/right */
+}
+
+.offer1,
+.offer2 {
+  flex: 1 1 45%; /* responsive width */
+  min-height: 400px;
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.offer-card1 {
+  background-color:rgba(204, 206, 167, 1) !important;
+}
+
+.offer-card2 {
+  background-color: rgba(214, 190, 190, 1) !important;
+}
+
+/* Unified button style */
+.btn1,
+.btn2 {
+  width: 170px;
+  height: 48px;
+  border: 1px solid #fff;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn1 {
+  background-color: rgba(204, 206, 167, 1);
+}
+
+.btn2 {
+  background-color: rgba(214, 190, 190, 1);
+}
+
+.btn1:hover,
+.btn2:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* ✅ Mobile responsiveness */
+@media (max-width: 768px) {
+  .offer1,
+  .offer2 {
+    flex: 1 1 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}

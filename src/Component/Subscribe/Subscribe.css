@@ -1,0 +1,74 @@
+.subscribe {
+  min-height: 250px;
+  width: 100%;
+  text-align: center;
+  background-color: rgb(94, 3, 3);
+  margin-top: 40px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.text {
+  color: #fffffffa;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px; /* keeps it centered */
+}
+
+.ip {
+  flex: 1;
+  background-color: rgba(94, 3, 3, 0.062);
+  height: 60px;
+  padding: 0 15px;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.button {
+  min-width: 120px;
+  background-color: white;
+  color: rgb(94, 3, 3);
+  font-weight: 600;
+  border: none;
+  border-radius: 0 8px 8px 0;
+}
+
+/* ✅ Mobile Responsiveness */
+@media (max-width: 576px) {
+  .text {
+    font-size: 20px;
+  }
+
+  .input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ip {
+    border-radius: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .button {
+    border-radius: 8px;
+    width: 100%;
+    height: 50px;
+  }
+}

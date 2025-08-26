@@ -1,0 +1,31 @@
+.heading-container1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 123px;
+  
+  
+  
+}
+
+.line1 {
+  height: 1px;
+  width: 410px;
+  background-color: rgba(245, 186, 191, 0.87);
+  height: 1px;
+}
+.line2 {
+  height: 1px;
+  width: 410px;
+  background-color: rgba(245, 186, 191, 0.87);
+  height: 1px;
+  
+}
+.heading-text {
+  font-size: 24px;
+  font-weight: 600;
+
+  
+}
+.product-card {
+  margin: 20px; }

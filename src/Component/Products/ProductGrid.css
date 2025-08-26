@@ -1,0 +1,38 @@
+.product-grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 768px) {
+  .product-grid {
+    gap: 15px;
+  }
+
+  .product-card {
+    max-width: 45%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-card {
+    max-width: 90%;
+  }
+}
+.view-all{
+  
+  margin: 30px 583px;
+}
+.btn{
+  height: 48px;
+  width: 170px;
+  color: white;
+  background-color: rgb(124, 5, 5);
+  
+}
+.btn:hover{
+  transform: scale(1.02);
+  background-color: rgb(16, 63, 13);
+}
